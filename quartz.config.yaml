@@ -259,10 +259,7 @@ plugins:
       position: beforeBody
       priority: 15
       display: all
-  - source:
-      name: quartz-themes
-      repo: github:saberzero1/quartz-themes
-      subdir: plugin
+  - source: "@quartz-themes/core"
     enabled: false
     options:
       theme: default
