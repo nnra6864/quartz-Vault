@@ -16,7 +16,7 @@ jobs:
           rm -rf content
           ORIGIN_URL=$(git remote get-url origin)
           VAULT_URL="${ORIGIN_URL%/*}/Vault"
-          git clone --recurse --depth 1 "$VAULT_URL" content
+          git clone --recurse "$VAULT_URL" content
 
       - run: npm ci
       - run: npx quartz plugin install --from-config
